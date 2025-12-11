@@ -1,0 +1,2 @@
+# python -m scripts.download_training_data --save_dir ~/zhongyufeng/code/spoc-robot-training/downloads/training_data --types fifteen
+python -m scripts.download_training_data --save_dir ~/zhongyufeng/code/spoc-robot-training/downloads/training_data --types all
